@@ -27,6 +27,5 @@ public class altura_min {
             cont_n++;
             num_arr++;
         }
-
     }
 }
