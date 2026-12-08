@@ -8,24 +8,22 @@ public class altura_min {
 
         int nens_tot = sc.nextInt();
         float[] altura_nen = new float[nens_tot];
-        int cont_n = 0;
         int cont_arr = 0;
-
         while (nens_tot > cont_arr){
             altura_nen[cont_arr] = sc.nextFloat();
             cont_arr++;
         }
+
+        int cont_n = 0;
         float altura_p = sc.nextFloat();
-        int num_arr = 0;
         while (nens_tot > cont_n){
-            if (altura_nen[num_arr] >= altura_p){
+            if (altura_nen[cont_n] >= altura_p){
                 System.out.println("SI");
             }
             else {
                 System.out.println("NO");
             }
             cont_n++;
-            num_arr++;
         }
     }
 }
