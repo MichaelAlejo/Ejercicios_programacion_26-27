@@ -6,20 +6,23 @@ public class apunts {
         Scanner sc = new Scanner(System.in);
         sc.useLocale(Locale.ENGLISH);
 
-        int num_tot = sc.nextInt();
-        int[] numero = new int[num_tot];
-        String[] frase = new String[num_tot];
-        int cont_arr = 0;
+        int total = sc.nextInt();
+        String[] ordenado = new String[total];
+        int cont_t = 0;
 
-        while (num_tot > cont_arr) {
-            numero[cont_arr] = sc.nextInt();
-            frase[cont_arr] = sc.nextLine();
-            cont_arr++;
+        while (total > cont_t){
+            int linea = sc.nextInt();
+            ordenado[linea - 1] = sc.nextLine();
+            cont_t++;
         }
-        String[] ordenado = new String[num_tot];
-        int cont_orden = 0;
-        while (num_tot > cont_orden){
 
+        int cont_m = 0;
+        int num = 1;
+        while(total > cont_m){
+            System.out.println(num + " " + ordenado[cont_m]);
+            cont_m++;
+            num++;
         }
+
     }
 }
