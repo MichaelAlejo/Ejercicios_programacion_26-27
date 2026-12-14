@@ -14,9 +14,7 @@ public class repetits {
             frase[i] = sc.next();
         }
 
-        System.out.print(frase[0] + " ");
-
-        for (int i = 1; i < total; i++) {
+        for (int i = 0; i < total; i++) {
             int j = 0;
             for (j = 0; j < i; j++) {
                 if (frase[j].equals(frase[i])){
