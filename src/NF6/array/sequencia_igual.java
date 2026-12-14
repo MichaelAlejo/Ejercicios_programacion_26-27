@@ -1,44 +1,33 @@
 import java.util.Locale;
 import java.util.Scanner;
 
-public class sequencia_igual {
+public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         sc.useLocale(Locale.ENGLISH);
 
-        int num_tot1 = sc.nextInt();
-        int[] numeros1 = new int[num_tot1];
-        int cont_arr1 = 0;
+        int total1 = sc.nextInt();
+        int array[] = new int[total1];
 
-        while (num_tot1 > cont_arr1) {
-            numeros1[cont_arr1] = sc.nextInt();
-            cont_arr1++;
+        for (int i = 0; i < total1; i++) {
+            array[i] = sc.nextInt();
         }
+        int total2 = sc.nextInt();
+        int array2[] = new int[total2];
 
-        int num_tot2 = sc.nextInt();
-        int[] numeros2 = new int[num_tot2];
-        int cont_arr2 = 0;
-
-        while (num_tot2 > cont_arr2) {
-            numeros2[cont_arr2] = sc.nextInt();
-            cont_arr2++;
+        if (total1 != total2){
+            System.out.println(false);
+            return;
         }
-
-        int cont_num = 0;
-        int num_arr = 0;
-
-        while (cont_num < num_tot2 && num_tot1 == num_tot2){
-            if (numeros1[num_arr] != numeros2[num_arr]){
-                break;
+        for (int i = 0; i < total1; i++) {
+            array2[i] = sc.nextInt();
+        }
+        for (int i = 0; i < total2; i++) {
+            if (array[i] != array2[i]){
+                System.out.println(false);
+                return;
             }
-            num_arr++;
-            cont_num++;
         }
-        if (num_tot2 == cont_num){
-            System.out.println("true");
-        }
-        else {
-            System.out.println("false");
-        }
+        System.out.println(true);
     }
 }
