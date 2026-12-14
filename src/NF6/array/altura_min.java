@@ -1,29 +1,27 @@
 import java.util.Locale;
 import java.util.Scanner;
 
-public class altura_min {
+public class candau {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         sc.useLocale(Locale.ENGLISH);
 
-        int nens_tot = sc.nextInt();
-        float[] altura_nen = new float[nens_tot];
-        int cont_arr = 0;
-        while (nens_tot > cont_arr){
-            altura_nen[cont_arr] = sc.nextFloat();
-            cont_arr++;
+        int total =  sc.nextInt();
+        float array[] = new float[total];
+        
+        for (int i = 0; i < total; i++) {
+            array[i] = sc.nextFloat();
         }
-
-        int cont_n = 0;
-        float altura_p = sc.nextFloat();
-        while (nens_tot > cont_n){
-            if (altura_nen[cont_n] >= altura_p){
-                System.out.println("SI");
+        
+        float altura_min = sc.nextFloat();
+        
+        for (int i = 0; i < total; i++) {
+                if(array[i] >= altura_min){
+                    System.out.println("SI");
+                }
+                else{
+                    System.out.println("NO");
+                }
             }
-            else {
-                System.out.println("NO");
-            }
-            cont_n++;
-        }
     }
 }
