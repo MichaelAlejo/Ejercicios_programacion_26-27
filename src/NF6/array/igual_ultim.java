@@ -1,30 +1,26 @@
 import java.util.Locale;
 import java.util.Scanner;
 
-public class igual_ultim {
+public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         sc.useLocale(Locale.ENGLISH);
 
-        int num_tot = sc.nextInt();
-        int[] numeros = new int[num_tot];
-        int cont_arr = 0;
+        int total = sc.nextInt();
+        int array[] = new int[total];
 
-        while (num_tot > cont_arr) {
-            numeros[cont_arr] = sc.nextInt();
-            cont_arr++;
+        for (int i = 0; i < total; i++) {
+            array[i] = sc.nextInt();
         }
-        int cont_n = 1;
-        int numero = 0;
-        int igual = 0;
 
-        while(num_tot > cont_n){
-            if (numeros[num_tot - 1] ==  numeros[numero]){
-                igual++;
+        int veces = 0;
+
+        for (int i = 1; i < total; i++) {
+            if (array[total -1] == array[i - 1]){
+                veces++;
             }
-            cont_n++;
-            numero++;
         }
-        System.out.println(igual);
+        System.out.println(veces);
+
     }
 }
