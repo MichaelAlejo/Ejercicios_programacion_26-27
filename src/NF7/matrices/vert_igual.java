@@ -19,7 +19,8 @@ public class vert_igual {
 
         for (int i = 0; i < columnas; i++) {
             for (int j = 0; j < filas; j++) {
-
+                if (numero[j][i] == (numero[j][i+1]){
+                }
             }
         }
 

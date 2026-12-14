@@ -9,26 +9,24 @@ public class repetits {
 
         int total = sc.nextInt();
         String[] frase = new String[total];
-        int cont_t = 0;
 
-        while (total > cont_t){
-            frase[cont_t] = sc.next();
-            cont_t++;
+        for (int i = 0; i < total; i++) {
+            frase[i] = sc.next();
         }
 
+        System.out.print(frase[0] + " ");
 
-        int cont_v = 0;
-
-        while (total > cont_v){
-            int revisar = 0;
-            while (cont_v > revisar){
-                if (frase[cont_v].equals(frase[revisar])){
+        for (int i = 1; i < total; i++) {
+            int j = 0;
+            for (j = 0; j < i; j++) {
+                if (frase[j].equals(frase[i])){
                     break;
                 }
-                revisar++;
             }
-            System.out.print(frase[cont_v] + " ");
-            cont_v++;
+            if (j == i){
+                System.out.print(frase[i] + " ");
+            }
+
         }
     }
 }

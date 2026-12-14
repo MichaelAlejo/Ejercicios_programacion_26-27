@@ -1,4 +1,3 @@
-import java.util.Arrays;
 import java.util.Locale;
 import java.util.Scanner;
 
@@ -16,7 +15,27 @@ public class ordenar_seq {
             cont_t++;
         }
 
-        int cont_o = 0;
+        int[] ordenado = new int[total];
+        int ord = 0;
+        int ord2= 1;
+        while(total > ord2){
+            if (numeros[ord] > numeros[ord2]){
+                if(ord2 != total -1) {
+                    ordenado[ord2 -1] = numeros[ord2 ];
+                    ordenado[ord +1] = numeros[ord ];
+                }
 
+            }
+            ordenado[ord2] = ordenado[ord2];
+                ord++;
+                ord2++;
+
+        }
+
+        int most = 0;
+        while(total > most){
+            System.out.print(ordenado[most] + " ");
+            most++;
+        }
     }
 }
