@@ -1,36 +1,28 @@
 import java.util.Locale;
 import java.util.Scanner;
 
-public class sumands {
+public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         sc.useLocale(Locale.ENGLISH);
 
         int codi = sc.nextInt();
         int total = sc.nextInt();
-        int[] numeros = new int[total];
-        int cont = 0;
+        int array[] = new int[total];
 
-        while (total > cont){
-            numeros[cont] = sc.nextInt();
-            cont++;
+        for (int i = 0; i < total; i++) {
+            array[i] = sc.nextInt();
         }
 
-        int cont_n1 = 0;
-
-        while (total > cont_n1){
-            int cont_n2 = cont_n1 + 1;
-            while (total > cont_n2){
-                if (numeros[cont_n1] + numeros[cont_n2] == codi){
-                    System.out.println(numeros[cont_n1] + " " + numeros[cont_n2]);
+        for (int i = 0; i < total; i++) {
+            for (int j = 1; j < total; j++) {
+                if (array[i] + array[j] == codi && array[i] != array[j]){
+                    System.out.println(array[i] + " " + array[j]);
                     return;
                 }
-                cont_n2++;
             }
-            cont_n1++;
         }
-        System.out.println("-1" + " " + "-1");
-
+        System.out.println("-1 " + "-1");
 
     }
 }
