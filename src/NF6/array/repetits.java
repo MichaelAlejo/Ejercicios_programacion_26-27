@@ -14,17 +14,22 @@ public class repetits {
             frase[i] = sc.next();
         }
 
+        // Recorre cada palabra del array una por una
         for (int i = 0; i < total; i++) {
-            int j = 0;
+            int j = 0; // Se declara fuera para poder comprobar su valor al salir del bucle
+        
+            // Mira todas las palabras anteriores a la posición 'i'
             for (j = 0; j < i; j++) {
-                if (frase[j].equals(frase[i])){
+                // Si encuentra una palabra igual, corta el bucle porque ya está repetida
+                if (frase[j].equals(frase[i])) {
                     break;
                 }
             }
-            if (j == i){
+        
+            // Si 'j' llegó hasta 'i', significa que no hubo break (no estaba repetida) y la imprime
+            if (j == i) {
                 System.out.print(frase[i] + " ");
             }
-
         }
     }
 }
